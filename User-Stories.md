@@ -14,6 +14,7 @@ Acceptance criteria:
   *  Email
   *  Password
 * On creating a successful account user should be redirected to home page. 
+
 ## Manage profile 
 ### My profile: 
 As a user I should be able to see my profile so that I can view my profile information. 
@@ -26,7 +27,6 @@ Acceptance criteria:
 * User should be able to edit first name, last name and email address by clicking on profile in dropdown menu of user icon. 
 
 ### View game stats (bonus feature)
-
 
 ## Game room management:
 ### Create room:
@@ -69,9 +69,8 @@ As I user I should be able to invite others to join my room so that I can have p
 * User should be able to send invite by sharing room code. 
 
 ## Manage room members:
-### Add members:
-### delete members:
-### update members:
+### Accept members:
+### Remove members:
 ### view members:
 ### room chat: (bonus)
 
