@@ -13,7 +13,8 @@ Boardmania is a site where users can play browser based game(LUDO). (https://en.
 * User can edit profile. 
 * User can view profile. 
 
-## 3. Game room management
+# Core features: 
+## 1. Game room management
 * Logged in user can create room. 
 * By default user who create room will become owner of the room.
 * User can set type of room. It can be public/private
@@ -24,23 +25,24 @@ Boardmania is a site where users can play browser based game(LUDO). (https://en.
 * User can join any public room created by other users. They can also join private rooms by using room code.
 * User can invite other to join their room by sharing room code or invite URL. 
 
-## 4. Manage room members
-* user can approve membership request. 
-* user can remove member from room. 
-* User can view all members of the room. 
-
-## 5. Game management
+## 2. Game management
 * user can start a new game.
 * user can invite players to play game.
 * As a viewer user can view a game. 
 * user can play game
 
-## 6. Chat
+## 3. Manage room members
+* user can approve membership request. 
+* user can remove member from room. 
+* User can view all members of the room. 
+
+## 4. Chat
 * Game chat
 * Room chat
-## 7. Re-watch game
-## 8. View stats 
-## 9. Play with computer
+# Bonus features
+## 1. View stats 
+## 2. Re-watch game
+## 3. Play with computer
  
 
 
