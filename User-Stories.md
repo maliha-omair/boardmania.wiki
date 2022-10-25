@@ -66,11 +66,20 @@ Acceptance criteria:
 * User should be able to send request to join a private room. 
 ### invite friends: 
 As I user I should be able to invite others to join my room so that I can have players in my room. 
+Acceptance criteria:
 * User should be able to send invite by sharing room code. 
 
 ## Manage room members:
 ### Accept members:
+As a user I should be able to accept members so that I can have players and viewers in my room. 
+Acceptance criteria: 
+* User should be able to admit members to room
+* User should be able to reject the request of member to enter the room
+* If a member is accepted by user it should increase the count of total members in room.
 ### Remove members:
+As a user and owner of the room I should be able to remove any member from game room.
+Acceptance criteria:
+
 ### view members:
 ### room chat: (bonus)
 
