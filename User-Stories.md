@@ -97,7 +97,10 @@ Acceptance criteria:
 * The user who will start game should wait for other players to join. 
 * User can choose if it is 2 players or 4 players game.
 ### invite players:
-
+As a user I should be able to invite players to my game so that I can play with them. 
 ### play game: 
+As a user I should be able to join game so that I can play that game
 ### view game: (bonus feature) 
+As a user I should be able to view game so that I can see other players play game. 
 ### game chat: (bonus) 
+As a user I should be able to chat with other players during game. 
