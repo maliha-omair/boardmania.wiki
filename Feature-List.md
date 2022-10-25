@@ -28,8 +28,9 @@ Boardmania is a site where users can play browser based game(LUDO). (https://en.
 ## 2. Game management
 * user can start a new game.
 * user can invite players to play game.
-* As a viewer user can view a game. 
+* user can end the game
 * user can play game
+* As a viewer user can view a game. (bonus)
 
 ## 3. Manage room members
 * user can approve membership request. 
