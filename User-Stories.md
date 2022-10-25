@@ -82,6 +82,7 @@ Acceptance criteria:
 * Owner of the room should be able to remove any member from room. 
 ### view members:
 As a user I should be able to see members so that I can play with them. 
+Acceptance criteria:
 * User should be able to see list of members on right side of page
 * User should be able to start new game and choose room members from dropdown list to send invite to play with them. 
 * If user is owner they should be able to see manage members next to list of all members. 
@@ -90,11 +91,13 @@ As a user I should be able to see members so that I can play with them.
 ## Game management:
 ### start game:
 As a user I should be able to start a game so that I can play LUDO with other players.
+Acceptance criteria:
 * User should be able to start new game in room. 
 * The user who will start game can end the game too anytime. 
 * The user who will start game should wait for other players to join. 
 * User can choose if it is 2 players or 4 players game.
 ### invite players:
+
 ### play game: 
 ### view game: (bonus feature) 
 ### game chat: (bonus) 
