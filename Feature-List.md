@@ -37,9 +37,12 @@ Boardmania is a site where users can play browser based game(LUDO). (https://en.
 * user can remove member from room. 
 * User can view all members of the room. 
 
+
 ## 4. Chat
 * Game chat
 * Room chat
+
+
 # Bonus features
 ## 1. View stats 
 ## 2. Re-watch game
