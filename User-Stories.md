@@ -92,14 +92,14 @@ Acceptance Criteria:
 As a user I should be able to delete the game if I am the owner of that game. 
 * User should be able to delete the game they have created.
 
-### game chat: (bonus) 
+### game chat:
 As a user I should be able to chat with other members in the same game including players and viewers. 
 Acceptance criteria: 
 * User should be able to send messages 
 * User should be able to receive from all players in the room.
 * message should be remain in same room and should not go to other rooms. 
 
-#Resume Game:
+# Resume Game:
 As a user I should be able to resume game that is in progress so that I can continue playing or watching in going game. 
 Acceptance Criteria: 
 * I should be able to resume where I left from.
