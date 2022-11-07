@@ -92,6 +92,13 @@ Acceptance Criteria:
 As a user I should be able to delete the game if I am the owner of that game. 
 * User should be able to delete the game they have created.
 
+# LUDO Game: 
+* Ludo is a 2 player game.
+* Ludo has some rules.
+* The person whose pawns reaches to the end block first should win the game. 
+* It is a turn based game. 
+* User will roll dice and then move pawn based on the number they get on dice.
+
 ### game chat:
 As a user I should be able to chat with other members in the same game including players and viewers. 
 Acceptance criteria: 
@@ -106,9 +113,3 @@ Acceptance Criteria:
 * If I am player I should be able to continue playing.
 * If I am a viewer I should be able to continue viewing. 
 
-# LUDO Game: 
-* Ludo is a 2 player game.
-* Ludo has some rules.
-* The person whose pawns reaches to the end block first should win the game. 
-* It is a turn based game. 
-* User will roll dice and then move pawn based on the number they get on dice.
